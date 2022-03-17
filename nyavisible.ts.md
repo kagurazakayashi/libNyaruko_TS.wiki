@@ -1,5 +1,5 @@
 # nyavisible.ts
-**元素显示相关**
+**import NyaLib from "./main";**
 
 ## 立即显示
 - `static show(obj: HTMLElement): void`

@@ -1,5 +1,5 @@
 # nyanetwork.ts
-**网络请求相关**
+**网络请求和返回信息处理**
 
 ## 发送 GET 请求
 - `static get<T extends unknown>(url: string, data?: T, callback?: (data: XMLHttpRequest | null, status: number) => void, async = true): void`

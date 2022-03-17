@@ -1,16 +1,26 @@
 # nyadom.ts
-**网页元素 DOM 相关操作**
+**网页元素的各种获取、处理、查找、检查**
 
 ## 获取 HTML DOM 对象
 - `static dom(element: string, parentDOM = document.body): HTMLElement | HTMLElement[] | null`
-  - `string` element 对象描述（'div','.divclass','#divid','[value]'）
+  - `string` element 对象描述（NyaDom.div,'.divclass','#divid','[value]'）
   - `HTMLElement` parentDOM 要从哪个元素中获取
   - `HTMLElement|HTMLElement[]|null` HTML 对象/对象组/空
 
-## 快捷通过 id 获取取 div（假设该 id 一定存在）
-- `static divById(element: string): HTMLDivElement`
-  - `string` element div 的 id
-  - `HTMLDivElement` div 对象
+## 通过 id 获取网页元素（假设该网页元素一定存在）
+- `static byId(id: string): HTMLElement`
+  - `string` id 网页元素的 id
+  - `HTMLElement` 网页元素对象
+
+## 通过 class 获取网页元素（假设该网页元素一定存在）
+- `static byClassFirst(className: string): HTMLElement`
+  - `string` className 网页元素的 class
+  - `HTMLElement` 网页元素对象
+
+## 通过 class 获取网页元素数组（假设该网页元素一定存在）
+- `static byClass(className: string): HTMLElement[]`
+  - `string` className 网页元素的 class
+  - `HTMLElement` 网页元素对象
 
 ## 取出指定 DOM 元素中的所有包含指定属性的元素
 - `static getHasAttribute(attributeName: string, parentDOM = document.body): HTMLElement[]`

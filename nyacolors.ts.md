@@ -1,8 +1,9 @@
 # nyacolors.ts
-**颜色相关**
+**色彩转换和调整**
 
-## @param {string} hex 16进制颜色，输入包括'#'，支持 #RGB, #RRGGBB(推荐), #RRGGBBAA
+## 16进制颜色转换为 NyaColor
 - `static colorHex2Int(hex: string): NyaColor`
+  - `string` hex 16进制颜色，输入包括'#'，支持 #RGB, #RRGGBB(推荐), #RRGGBBAA
   - `NyaColor` 10进制颜色 RGB / RGBA （没有 alpha 信道时 alpha 为 -1）
 
 ## 调整颜色亮度

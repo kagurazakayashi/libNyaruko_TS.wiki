@@ -1,5 +1,5 @@
 # nyaargv.ts
-**URI 和参数相关**
+**地址栏参数相关**
 
 ## 获得网址中 # 后面的参数
 - `static argv(getKey?: string): string[][] | string`

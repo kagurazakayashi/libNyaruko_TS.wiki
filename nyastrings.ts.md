@@ -1,5 +1,5 @@
 # nyastrings.ts
-**字符串处理相关**
+**字符串相关处理，包含一些特定字符串的提取、生成等功能。**
 
 ## 获取两字符串之间的内容
 - `static stringNode(strSource: string, strStart: string, strEnd: string): string`

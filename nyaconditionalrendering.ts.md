@@ -1,5 +1,5 @@
 # nyaconditionalrendering.ts
-**根据 HTML 中的特殊属性影响操作**
+**处理嵌入到网页元素属性中的指令**
 
 ## 多语言：根据 HTML 元素中的 y-lang 属性将语言文本呈现到该元素，应在 DOM 加载完成后使用。
 - `static yLang(language: string, removeAttr = true, parentDOM = document.body): number`
