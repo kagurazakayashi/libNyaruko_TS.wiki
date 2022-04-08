@@ -1,5 +1,5 @@
 # nyatemplate.ts
-**模板网页加载功能，可专门做一个 `html` 文件或 `css` 文件存放一个或多个模板代码。**
+**HTML/CSS 模板加载功能**
 
 ## 读入模板网页
 - `static loadTemplateHtml(templateFileCode: string, templateID: string = '', replaceList: string[][] = [], replaceAll: boolean = false): string`
@@ -17,3 +17,5 @@
   - `boolean` replaceAll 是否全部替换（仅在模板里有同名变量时打开以免浪费性能）
   - `string` 从模板生成的 HTML
 
+
+[返回目录 INDEX](Home.md)

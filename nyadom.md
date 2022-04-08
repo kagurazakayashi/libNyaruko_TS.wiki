@@ -69,6 +69,17 @@
   - `boolean` showWarn 是否在浏览器控制台显示找不到对象的信息
   - `any` 找到的属性对象或默认值
 
+## 添加/修改/删除 <meta> 信息
+- `static metaSet(name: string, content?: string): number`
+  - `string` name meta 标签的 name
+  - `string` content meta 标签的 content 值，留空为删除
+  - `number` 处理结果： 0删除 1添加 2修改
+
+## 获取 <meta> 信息
+- `static metaGet(name: string): string`
+  - `string` name meta 标签的 name
+  - `string` meta 标签的 content 值
+
 ## 对象的长度
 - `static count(obj: object): number`
   - `object` obj 要检查的对象 [] 或 ``
@@ -79,3 +90,5 @@
   - `object[]` obj 要检查的对象数组
   - `object[]` 清理后的对象数组
 
+
+[返回目录 INDEX](Home.md)

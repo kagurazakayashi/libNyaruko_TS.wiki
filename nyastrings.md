@@ -1,5 +1,5 @@
 # nyastrings.ts
-**字符串相关处理，包含一些特定字符串的提取、生成等功能。**
+**字符串相关处理，提取、生成等**
 
 ## 获取两字符串之间的内容
 - `static stringNode(strSource: string, strStart: string, strEnd: string): string`
@@ -30,3 +30,5 @@
   - `string[]` timeUnitStr 自定义时间分隔文本（s结尾复数需要带上s，输出时会自动增减）
   - `string` 描述文本
 
+
+[返回目录 INDEX](Home.md)
