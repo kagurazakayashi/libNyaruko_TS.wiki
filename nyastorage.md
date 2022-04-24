@@ -102,4 +102,4 @@
   - `boolean[]` [是否支持sessionStorage, 是否支持localStorage]
 
 
-[返回目录 INDEX](Home.md)
+[返回目录 INDEX](Home)

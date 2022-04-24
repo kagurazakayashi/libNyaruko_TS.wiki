@@ -7,4 +7,4 @@
   - `string[]|string` 取得的键值或值
 
 
-[返回目录 INDEX](Home.md)
+[返回目录 INDEX](Home)

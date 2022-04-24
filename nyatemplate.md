@@ -18,4 +18,4 @@
   - `string` 从模板生成的 HTML
 
 
-[返回目录 INDEX](Home.md)
+[返回目录 INDEX](Home)

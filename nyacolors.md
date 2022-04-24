@@ -14,4 +14,4 @@
   - `string` 修改后的16进制颜色
 
 
-[返回目录 INDEX](Home.md)
+[返回目录 INDEX](Home)
