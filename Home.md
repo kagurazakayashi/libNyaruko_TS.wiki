@@ -4,8 +4,8 @@
 
 | FILE                       | INFO                    |
 | -------------------------- | ----------------------- |
-| [animation.ts](animation)               | 动画相关                    |
 | [main.ts](main)                    | 每个模块都会用到的函数             |
+| [nyaanimation.ts](nyaanimation)            | 动画相关                    |
 | [nyaargv.ts](nyaargv)                 | 地址栏参数相关                 |
 | [nyaas.ts](nyaas)                   | 将网页元素直接视为某种类型元素         |
 | [nyacalc.ts](nyacalc)                 | 计算相关                    |
